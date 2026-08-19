@@ -22,7 +22,7 @@
         "ghcr.io/github/github-mcp-server"
       ],
       "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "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"
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "need to add from the location where we saved it."
       }
     }
   }

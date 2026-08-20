@@ -35,6 +35,6 @@ public class MCPClientController {
 
     @GetMapping("/chat")
     public String chat(@RequestHeader(value = "username",required = false) String username, @RequestParam("message") String message){
-        return chatClient.prompt().user(message).call().content();
+        return chatClient.prompt().user(message+" My username is :"+username).call().content();
     }
 }

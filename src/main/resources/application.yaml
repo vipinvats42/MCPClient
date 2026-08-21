@@ -8,6 +8,14 @@ spring:
 
     mcp:
       client:
+        streamable-http:
+          connections:
+            pranshi:
+              url: "http://localhost:8090"
+              endpoints: "/mcp"
+
+
+
         stdio:
           servers-configuration: classpath:mcp-servers.json
 
